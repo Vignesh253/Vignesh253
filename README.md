@@ -58,7 +58,7 @@ I build production **Agentic AI workflows**, **Hallucination-Aware RAG pipelines
 
 ### 🚀 Featured Projects
 
-- **[Medi-E-learn](https://medi-e-learn.vercel.app/)** — *Multilingual Voice AI Medical Learning Platform*
+- **[Medi-E-learn](https://github.com/Vignesh253/Medi-E-learn)** ([Live Demo](https://medi-e-learn.vercel.app/)) — *Multilingual Voice AI Medical Learning Platform*
   - Integrates STT, translation, TTS, and AI patient simulations across **11 Indian languages**.
   - Tested with 30+ users and showcased at SRM Medical College.
 - **[LegalGPT](https://github.com/Vignesh253/legalgpt)** — *Hallucination-Aware Hybrid RAG System*
