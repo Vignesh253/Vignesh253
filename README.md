@@ -67,13 +67,13 @@
 
 ### 📊 GitHub Stats & Activity
 
-<p align="left">
+<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Vignesh253&theme=tokyonight&hide_border=true" alt="Vignesh253 GitHub Streak" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vignesh253&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top Languages" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vignesh253&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" width="100%" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="GitHub Activity & Profile Summary" width="100%" />
 </p>
 
 ---
