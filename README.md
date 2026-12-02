@@ -1,9 +1,16 @@
-<h1 align="left">Hi, I'm Vignesh Sivaguru 👋</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:0f766e&height=170&section=header&text=Vignesh%20Sivaguru&fontSize=44&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20Intern%20%40%20Tredence%20%7C%20Final-Year%20CSE%20%40%20SRM%20IST&descAlignY=62&descSize=16" width="100%" />
+</p>
 
-**AI Engineer Intern @ Tredence | Final-Year B.Tech CSE @ SRM IST | 3× IEEE Published | Kaggle Global Top 3 (3/825)**
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+LangGraph+Multi-Agent+Orchestration+%40+Tredence;3x+IEEE+Published+%7C+1+Accepted+%7C+Silver+Medal+Best+Paper;Kaggle+Global+Top+3+(3%2F825)+%7C+7x+Hackathon+Winner;Multilingual+Voice+AI+%26+Hallucination-Aware+RAG+Systems" alt="Typing SVG" />
+  </a>
+</p>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Status-Open_to_AI_Engineer_%26_Summer_2027_Research-10B981?style=for-the-badge" alt="Open to Work" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Vignesh253&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Open_to-AI_Engineer_%26_Summer_2027_Research-10B981?style=for-the-badge" alt="Open to Work" />
   <a href="https://www.linkedin.com/in/vignesh-sivaguru-0a2396287/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -12,7 +19,9 @@
   </a>
 </p>
 
-I build production **Agentic AI workflows**, **Hallucination-Aware RAG pipelines**, and **Multimodal / Speech AI systems**. Currently working on LangGraph multi-agent orchestration at Tredence, with 4 AI internships, 4 research papers (3 IEEE published + 1 accepted), and 7× hackathon wins.
+<p align="center">
+  <img src="assets/terminal.svg" alt="Vignesh AI Lab Terminal" width="100%" />
+</p>
 
 ---
 
@@ -22,6 +31,14 @@ I build production **Agentic AI workflows**, **Hallucination-Aware RAG pipelines
 | :--- | :--- | :--- | :--- |
 | **Medi-E-learn** | Multilingual Voice AI Medical Learning (11 Languages) | Whisper STT, TTS, Groq/Sarvam, JS | [![Live Demo](https://img.shields.io/badge/Try_Live-Vercel-000000?style=flat-square&logo=vercel)](https://medi-e-learn.vercel.app/) |
 | **RegulatorCockpit** | 6-Agent Regulatory & Compliance Intelligence | LangGraph, FastAPI, Supabase, Jira, Docker | [![Live Space](https://img.shields.io/badge/Try_Live-HF_Spaces-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/viki45101/RegulatorCockpit) |
+
+---
+
+### ⚡ How My AI Systems Work
+
+<p align="center">
+  <img src="assets/agent-flow.svg" alt="Animated Multi-Agent & Multimodal AI Flow" width="100%" />
+</p>
 
 ---
 
@@ -52,11 +69,15 @@ I build production **Agentic AI workflows**, **Hallucination-Aware RAG pipelines
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Stats & Activity
 
 <p align="left">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Vignesh253&theme=tokyonight&hide_border=true" alt="Vignesh253 GitHub Streak" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vignesh253&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vignesh253&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" width="100%" />
 </p>
 
 ---
@@ -108,3 +129,7 @@ I build production **Agentic AI workflows**, **Hallucination-Aware RAG pipelines
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vignesh253/Vignesh253/output/github-contribution-grid-snake.svg" />
   <img alt="github-snake" src="https://raw.githubusercontent.com/Vignesh253/Vignesh253/output/github-contribution-grid-snake.svg" />
 </picture>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:1e1b4b,100:0f172a&height=100&section=footer" width="100%" />
+</p>

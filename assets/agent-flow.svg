@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" height="220">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <path id="pathTop" d="M 175 110 C 230 110, 240 60, 295 60" />
+    <path id="pathBot" d="M 175 110 C 230 110, 240 160, 295 160" />
+    <path id="pathMidTop" d="M 465 60 C 515 60, 520 110, 565 110" />
+    <path id="pathMidBot" d="M 465 160 C 515 160, 520 110, 565 110" />
+    <path id="pathOut" d="M 725 110 L 775 110" />
+  </defs>
+
+  <rect width="900" height="220" rx="14" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.5" />
+  <text x="24" y="30" fill="#8b949e" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2">MULTI-AGENT &amp; MULTIMODAL AI ARCHITECTURE</text>
+
+  <!-- Connection Paths -->
+  <use href="#pathTop" fill="none" stroke="#30363d" stroke-width="2" />
+  <use href="#pathBot" fill="none" stroke="#30363d" stroke-width="2" />
+  <use href="#pathMidTop" fill="none" stroke="#30363d" stroke-width="2" />
+  <use href="#pathMidBot" fill="none" stroke="#30363d" stroke-width="2" />
+  <use href="#pathOut" fill="none" stroke="#30363d" stroke-width="2" />
+
+  <!-- Animated Data Pulses -->
+  <circle r="4" fill="#38bdf8" filter="url(#glow)">
+    <animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#pathTop" /></animateMotion>
+  </circle>
+  <circle r="4" fill="#a855f7" filter="url(#glow)">
+    <animateMotion dur="2.2s" begin="0.4s" repeatCount="indefinite"><mpath href="#pathBot" /></animateMotion>
+  </circle>
+  <circle r="4" fill="#818cf8" filter="url(#glow)">
+    <animateMotion dur="2.2s" begin="1.0s" repeatCount="indefinite"><mpath href="#pathMidTop" /></animateMotion>
+  </circle>
+  <circle r="4" fill="#38bdf8" filter="url(#glow)">
+    <animateMotion dur="2.2s" begin="1.2s" repeatCount="indefinite"><mpath href="#pathMidBot" /></animateMotion>
+  </circle>
+  <circle r="4.5" fill="#10b981" filter="url(#glow)">
+    <animateMotion dur="1.4s" begin="1.6s" repeatCount="indefinite"><mpath href="#pathOut" /></animateMotion>
+  </circle>
+
+  <!-- Node 1: Input -->
+  <rect x="25" y="78" width="150" height="64" rx="10" fill="#161b22" stroke="#38bdf8" stroke-width="1.5" />
+  <text x="100" y="105" text-anchor="middle" fill="#f0f6fc" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">Multimodal Input</text>
+  <text x="100" y="124" text-anchor="middle" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11">Text · Speech · Vision</text>
+
+  <!-- Node 2A: LangGraph -->
+  <rect x="295" y="28" width="170" height="64" rx="10" fill="#161b22" stroke="#818cf8" stroke-width="1.5" />
+  <text x="380" y="55" text-anchor="middle" fill="#f0f6fc" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">LangGraph Agents</text>
+  <text x="380" y="74" text-anchor="middle" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11">Planner · Router · Tools</text>
+
+  <!-- Node 2B: Hybrid RAG + VLM -->
+  <rect x="295" y="128" width="170" height="64" rx="10" fill="#161b22" stroke="#a855f7" stroke-width="1.5" />
+  <text x="380" y="155" text-anchor="middle" fill="#f0f6fc" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">Hybrid RAG &amp; VLMs</text>
+  <text x="380" y="174" text-anchor="middle" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11">FAISS + BM25 · CLIP · Whisper</text>
+
+  <!-- Node 3: Guardrails -->
+  <rect x="565" y="78" width="160" height="64" rx="10" fill="#161b22" stroke="#f59e0b" stroke-width="1.5" />
+  <text x="645" y="105" text-anchor="middle" fill="#f0f6fc" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">Safety Guardrails</text>
+  <text x="645" y="124" text-anchor="middle" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11">Citation &amp; Faithfulness</text>
+
+  <!-- Node 4: Output -->
+  <rect x="775" y="78" width="100" height="64" rx="10" fill="#0f2922" stroke="#10b981" stroke-width="1.8">
+    <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite" />
+  </rect>
+  <text x="825" y="105" text-anchor="middle" fill="#34d399" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">Verified</text>
+  <text x="825" y="124" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, sans-serif" font-size="11">AI Output</text>
+</svg>
