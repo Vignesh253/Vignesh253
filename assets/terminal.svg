@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 230" width="100%" height="230">
-  <rect width="820" height="230" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 230" width="100%" height="230">
+  <rect width="880" height="230" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
   <!-- Window Header -->
-  <rect width="820" height="34" rx="12" fill="#161b22" />
-  <rect y="20" width="820" height="14" fill="#161b22" />
+  <rect width="880" height="34" rx="12" fill="#161b22" />
+  <rect y="20" width="880" height="14" fill="#161b22" />
   <circle cx="22" cy="17" r="6" fill="#ff5f56" />
   <circle cx="42" cy="17" r="6" fill="#ffbd2e" />
   <circle cx="62" cy="17" r="6" fill="#27c93f" />
-  <text x="410" y="21" text-anchor="middle" fill="#8b949e" font-family="Consolas, Monaco, monospace" font-size="12">vignesh@ai-lab: ~/portfolio</text>
+  <text x="440" y="21" text-anchor="middle" fill="#8b949e" font-family="Consolas, Monaco, monospace" font-size="12">vignesh@ai-lab: ~/portfolio</text>
 
   <!-- Terminal Lines -->
   <g font-family="Consolas, Monaco, monospace" font-size="12">
@@ -14,7 +14,7 @@
     <text x="24" y="86" fill="#e6edf3">Vignesh Sivaguru — AI Engineer Intern @ Tredence | Final-Year CSE @ SRM IST</text>
 
     <text x="24" y="118" fill="#34d399">$ cat research_and_awards.json</text>
-    <text x="24" y="140" fill="#79c0ff">{"ieee_published": 3, "accepted": 1, "award": "Silver Medal", "kaggle": "Top 3/825", "hackathons": "7x Winner"}</text>
+    <text x="24" y="140" fill="#79c0ff">{"ieee": 3, "accepted": 1, "award": "Silver Medal", "kaggle": "Top 3/825", "hackathons": "7x Winner"}</text>
 
     <text x="24" y="172" fill="#34d399">$ ./launch_flagships.sh --mode production</text>
     <text x="24" y="194" fill="#d2a8ff">[LIVE] Medi-E-learn (11 Languages) | RegulatorCockpit (6-Agent LangGraph) | LegalGPT (Hybrid RAG)</text>
