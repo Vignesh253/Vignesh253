@@ -19,10 +19,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="assets/terminal.svg?v=2" alt="Vignesh AI Lab Terminal" width="100%" />
-</p>
-
 ---
 
 ### 🌐 Live Deployed Apps (Try in 1 Click)
