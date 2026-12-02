@@ -2,7 +2,26 @@
 
 **AI Engineer Intern @ Tredence | Final-Year B.Tech CSE @ SRM IST | 3× IEEE Published | Kaggle Global Top 3 (3/825)**
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Status-Open_to_AI_Engineer_%26_Summer_2027_Research-10B981?style=for-the-badge" alt="Open to Work" />
+  <a href="https://www.linkedin.com/in/vignesh-sivaguru-0a2396287/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:vignesh45101@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
 I build production **Agentic AI workflows**, **Hallucination-Aware RAG pipelines**, and **Multimodal / Speech AI systems**. Currently working on LangGraph multi-agent orchestration at Tredence, with 4 AI internships, 4 research papers (3 IEEE published + 1 accepted), and 7× hackathon wins.
+
+---
+
+### 🌐 Live Deployed Apps (Try in 1 Click)
+
+| Application | Domain | Tech Stack | Live Link |
+| :--- | :--- | :--- | :--- |
+| **Medi-E-learn** | Multilingual Voice AI Medical Learning (11 Languages) | Whisper STT, TTS, Groq/Sarvam, JS | [![Live Demo](https://img.shields.io/badge/Try_Live-Vercel-000000?style=flat-square&logo=vercel)](https://medi-e-learn.vercel.app/) |
+| **RegulatorCockpit** | 6-Agent Regulatory & Compliance Intelligence | LangGraph, FastAPI, Supabase, Jira, Docker | [![Live Space](https://img.shields.io/badge/Try_Live-HF_Spaces-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/viki45101/RegulatorCockpit) |
 
 ---
 
@@ -59,8 +78,9 @@ I build production **Agentic AI workflows**, **Hallucination-Aware RAG pipelines
 ### 🚀 Featured Projects
 
 - **[Medi-E-learn](https://github.com/Vignesh253/Medi-E-learn)** ([Live Demo](https://medi-e-learn.vercel.app/)) — *Multilingual Voice AI Medical Learning Platform*
-  - Integrates STT, translation, TTS, and AI patient simulations across **11 Indian languages**.
-  - Tested with 30+ users and showcased at SRM Medical College.
+  - Integrates STT, translation, TTS, and AI patient simulations across **11 Indian languages** (tested with 30+ users at SRM Medical College).
+- **[RegulatorCockpit](https://github.com/Vignesh253/regulator-cockpit)** ([Live Space](https://huggingface.co/spaces/viki45101/RegulatorCockpit)) — *6-Agent LangGraph Regulatory Intelligence Platform*
+  - Orchestrates Researcher, Analyst, Impact, Conflict, Resolver, and Writer agents with automated PDF, Jira, and Slack outputs.
 - **[LegalGPT](https://github.com/Vignesh253/legalgpt)** — *Hallucination-Aware Hybrid RAG System*
   - Combines FAISS, BM25, neural reranking, and citation verification (~40% hallucination reduction over naive RAG).
 - **[Medical VQA-RAD (Bilinear Fusion + Gemini)](https://github.com/Vignesh253/Medical-VQA-RAD-Bilinear-Fusion-Gemini)** — *Multimodal Radiology Question Answering*
@@ -83,16 +103,8 @@ I build production **Agentic AI workflows**, **Hallucination-Aware RAG pipelines
 
 ---
 
-### 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/vignesh-sivaguru-0a2396287/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:vignesh45101@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://medi-e-learn.vercel.app/">
-    <img src="https://img.shields.io/badge/Medi--E--learn_Live-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Medi-E-learn Demo" />
-  </a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vignesh253/Vignesh253/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vignesh253/Vignesh253/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/Vignesh253/Vignesh253/output/github-contribution-grid-snake.svg" />
+</picture>
