@@ -9,12 +9,12 @@
   <text x="410" y="21" text-anchor="middle" fill="#8b949e" font-family="Consolas, Monaco, monospace" font-size="12">vignesh@ai-lab: ~/portfolio</text>
 
   <!-- Terminal Lines -->
-  <g font-family="Consolas, Monaco, monospace" font-size="13.5">
+  <g font-family="Consolas, Monaco, monospace" font-size="12">
     <text x="24" y="64" fill="#34d399">$ whoami</text>
     <text x="24" y="86" fill="#e6edf3">Vignesh Sivaguru — AI Engineer Intern @ Tredence | Final-Year CSE @ SRM IST</text>
 
     <text x="24" y="118" fill="#34d399">$ cat research_and_awards.json</text>
-    <text x="24" y="140" fill="#79c0ff">{"ieee_published": 3, "accepted": 1, "best_paper": "Silver Medal", "kaggle": "Top 3/825", "hackathons": "7x Winner"}</text>
+    <text x="24" y="140" fill="#79c0ff">{"ieee_published": 3, "accepted": 1, "award": "Silver Medal", "kaggle": "Top 3/825", "hackathons": "7x Winner"}</text>
 
     <text x="24" y="172" fill="#34d399">$ ./launch_flagships.sh --mode production</text>
     <text x="24" y="194" fill="#d2a8ff">[LIVE] Medi-E-learn (11 Languages) | RegulatorCockpit (6-Agent LangGraph) | LegalGPT (Hybrid RAG)</text>
