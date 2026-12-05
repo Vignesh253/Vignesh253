@@ -1,0 +1,103 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" width="100%" height="395">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="55%" stop-color="#0b1224" />
+      <stop offset="100%" stop-color="#091521" />
+    </linearGradient>
+    <pattern id="smallGrid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M 18 0 L 0 0 0 18" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.55" />
+    </pattern>
+    <radialGradient id="portraitGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Base Card -->
+  <rect width="900" height="395" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5" />
+  <rect width="900" height="395" rx="16" fill="url(#smallGrid)" opacity="0.4" />
+
+  <!-- Top Bar -->
+  <text x="48" y="42" fill="#64748b" font-family="Consolas, Monaco, monospace" font-size="11" letter-spacing="2">VIGNESH253 // LIVING IDENTITY</text>
+  <circle cx="842" cy="38" r="4" fill="#10b981">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <text x="854" y="42" fill="#94a3b8" font-family="Consolas, Monaco, monospace" font-size="11">LIVE</text>
+
+  <!-- Left Typography -->
+  <text x="48" y="96" fill="#38bdf8" font-family="Consolas, Monaco, monospace" font-size="12" letter-spacing="2.2">HELLO, WORLD. I'M</text>
+
+  <!-- 3D Layered Name: Vignesh -->
+  <text x="53" y="153" fill="#0f172a" font-family="Segoe UI, Arial Black, sans-serif" font-size="52" font-weight="900" letter-spacing="1">Vignesh</text>
+  <text x="51" y="151" fill="#1d4ed8" font-family="Segoe UI, Arial Black, sans-serif" font-size="52" font-weight="900" letter-spacing="1">Vignesh</text>
+  <text x="49" y="149" fill="#38bdf8" font-family="Segoe UI, Arial Black, sans-serif" font-size="52" font-weight="900" letter-spacing="1">Vignesh</text>
+  <text x="47" y="147" fill="#f8fafc" font-family="Segoe UI, Arial Black, sans-serif" font-size="52" font-weight="900" letter-spacing="1">Vignesh</text>
+
+  <!-- 3D Layered Name: Sivaguru -->
+  <text x="53" y="211" fill="#0f172a" font-family="Segoe UI, Arial Black, sans-serif" font-size="52" font-weight="900" letter-spacing="1">Sivaguru</text>
+  <text x="51" y="209" fill="#0f766e" font-family="Segoe UI, Arial Black, sans-serif" font-size="52" font-weight="900" letter-spacing="1">Sivaguru</text>
+  <text x="49" y="207" fill="#10b981" font-family="Segoe UI, Arial Black, sans-serif" font-size="52" font-weight="900" letter-spacing="1">Sivaguru</text>
+  <text x="47" y="205" fill="#e2e8f0" font-family="Segoe UI, Arial Black, sans-serif" font-size="52" font-weight="900" letter-spacing="1">Sivaguru</text>
+
+  <text x="48" y="248" fill="#cbd5e1" font-family="Consolas, Monaco, monospace" font-size="14">AI Engineer Intern @ Tredence · Final-Year CSE @ SRM IST</text>
+  <text x="48" y="272" fill="#94a3b8" font-family="Consolas, Monaco, monospace" font-size="13">LLMs · LangGraph · Multimodal AI · Voice AI · RAG</text>
+  <text x="48" y="294" fill="#64748b" font-family="Consolas, Monaco, monospace" font-size="12">Chennai, India</text>
+
+  <!-- Right ASCII Portrait Frame -->
+  <rect x="525" y="46" width="330" height="265" rx="10" fill="#060913" stroke="#1e293b" stroke-width="1" />
+  <circle cx="690" cy="178" r="125" fill="url(#portraitGlow)" />
+  <g font-family="Consolas, 'Courier New', monospace" font-size="7.4" fill="#cbd5e1" letter-spacing="1.4">
+    <text x="545" y="58" xml:space="preserve">%%%*+=+*+==--+####*=+==##################=</text>
+    <text x="545" y="65" xml:space="preserve">%@%*++=**==--*#*+=--:-=#%%%%%%##%%%##%%##+</text>
+    <text x="545" y="72" xml:space="preserve">%%%*+==*+=---+--::.:::::+################+</text>
+    <text x="545" y="79" xml:space="preserve">#%%*+=+#+=---::::........=%%#############+</text>
+    <text x="545" y="86" xml:space="preserve">#%%*+==#+=--..............=##############+</text>
+    <text x="545" y="93" xml:space="preserve">%%%*+++#*==-...............=%############+</text>
+    <text x="545" y="100" xml:space="preserve">%%%*+==#*==:...:....:.......+%###########+</text>
+    <text x="545" y="107" xml:space="preserve">#%%*+==#*=::...:....:.......=%###########+</text>
+    <text x="545" y="114" xml:space="preserve">%%%*+==**=:.....:...........=############+</text>
+    <text x="545" y="121" xml:space="preserve">%%%*===**=-........:::......=*###########+</text>
+    <text x="545" y="128" xml:space="preserve">%%%*+==**==:...:.:-==+-....:+**#######%##+</text>
+    <text x="545" y="135" xml:space="preserve">#%%*+==**==-....:-=**=--:..-=+**######%##+</text>
+    <text x="545" y="142" xml:space="preserve">%%#*+==**==-:..---=++===+-:===+*#########=</text>
+    <text x="545" y="149" xml:space="preserve">*+#*+==**=--=:-+++++=++++=====+*#########+</text>
+    <text x="545" y="156" xml:space="preserve">:+%#===*+==-=+=***++++***=-===+*#########+</text>
+    <text x="545" y="163" xml:space="preserve">*%#*+=+**==--+=+*****+**+---=++##########+</text>
+    <text x="545" y="170" xml:space="preserve">==++++=**==--*+=**+++=+++---=++##########+</text>
+    <text x="545" y="177" xml:space="preserve">:==+*==**=---*#+++=++==+=---=+*##########+</text>
+    <text x="545" y="184" xml:space="preserve">---++==**==--*#*++*+++*+=--=++*##########+</text>
+    <text x="545" y="191" xml:space="preserve">-:-++==**==--*##*=****+-=-.-++*##########+</text>
+    <text x="545" y="198" xml:space="preserve">:::+*==++==--*##=+=++=-=+=..+**##########+</text>
+    <text x="545" y="205" xml:space="preserve">--.=*==**==--*#=.**+++++*+:..=###########+</text>
+    <text x="545" y="212" xml:space="preserve">--:=*=+**=---*#:.+*******+:...-*#########+</text>
+    <text x="545" y="219" xml:space="preserve">==-+*==**----+=..=*******+:.:...-+#%#####+</text>
+    <text x="545" y="226" xml:space="preserve">--.=*==+*---::...-*******+.:::....:=*####+</text>
+    <text x="545" y="233" xml:space="preserve">--:=*==+*=-:...:.:++****+::::..:::...-*##+</text>
+    <text x="545" y="240" xml:space="preserve">==:=*==++:....::..:*****-......::.:::..=#+</text>
+    <text x="545" y="247" xml:space="preserve">==-=*==:..::....::.-***-...:::::.::::::.**</text>
+    <text x="545" y="254" xml:space="preserve">-++=*=:.:::::..::::.-*-.:::::::.:::::::.-*</text>
+    <text x="545" y="261" xml:space="preserve">**++*=::.::::::::::::::::::::::::::::::::+</text>
+    <text x="545" y="268" xml:space="preserve">++=+*-::.::::::::::::::::::::::::::::::::+</text>
+    <text x="545" y="275" xml:space="preserve">-=:=*::::::::::::::::-:::::::::::::::::::=</text>
+    <text x="545" y="282" xml:space="preserve">:-:=*::::::::::::::::::::::::::::::::::::-</text>
+    <text x="545" y="289" xml:space="preserve">.::=+::::::::::::::::::::::-::-:::::::::::</text>
+    <text x="545" y="296" xml:space="preserve">=*-=+::.::::::::---::-::::::::-:::-:::::::</text>
+    <text x="545" y="303" xml:space="preserve">=*##+:::.::::-------------------:--.::::::</text>
+  </g>
+
+  <!-- Bottom Divider & Metrics -->
+  <line x1="48" y1="325" x2="852" y2="325" stroke="#1e293b" stroke-width="1" />
+
+  <text x="48" y="350" fill="#64748b" font-family="Consolas, monospace" font-size="10" letter-spacing="1.4">REPOSITORIES</text>
+  <text x="48" y="373" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700">20</text>
+
+  <text x="235" y="350" fill="#64748b" font-family="Consolas, monospace" font-size="10" letter-spacing="1.4">IEEE PUBLICATIONS</text>
+  <text x="235" y="373" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700">3 + 1 Accepted</text>
+
+  <text x="470" y="350" fill="#64748b" font-family="Consolas, monospace" font-size="10" letter-spacing="1.4">KAGGLE GLOBAL</text>
+  <text x="470" y="373" fill="#10b981" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700">Top 3 / 825</text>
+
+  <text x="685" y="350" fill="#64748b" font-family="Consolas, monospace" font-size="10" letter-spacing="1.4">HACKATHONS</text>
+  <text x="685" y="373" fill="#a855f7" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700">7x Winner</text>
+</svg>

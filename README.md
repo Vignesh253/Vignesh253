@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:0f766e&height=170&section=header&text=Vignesh%20Sivaguru&fontSize=44&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20Intern%20%40%20Tredence%20%7C%20Final-Year%20CSE%20%40%20SRM%20IST&descAlignY=62&descSize=16" width="100%" />
+  <img src="assets/hero-wow.svg" alt="Vignesh Sivaguru — 3D Type & ASCII Portrait" width="100%" />
 </p>
 
 <p align="center">
