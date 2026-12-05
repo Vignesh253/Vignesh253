@@ -9,32 +9,27 @@
       <path d="M 18 0 L 0 0 0 18" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.55" />
     </pattern>
     <radialGradient id="portraitGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18" />
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.20" />
       <stop offset="100%" stop-color="#070b14" stop-opacity="0" />
     </radialGradient>
   </defs>
 
-  <!-- Base Card -->
   <rect width="900" height="395" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5" />
   <rect width="900" height="395" rx="16" fill="url(#smallGrid)" opacity="0.4" />
 
-  <!-- Top Bar -->
   <text x="48" y="42" fill="#64748b" font-family="Consolas, Monaco, monospace" font-size="11" letter-spacing="2">VIGNESH253 // LIVING IDENTITY</text>
   <circle cx="842" cy="38" r="4" fill="#10b981">
     <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
   </circle>
   <text x="854" y="42" fill="#94a3b8" font-family="Consolas, Monaco, monospace" font-size="11">LIVE</text>
 
-  <!-- Left Typography -->
   <text x="48" y="96" fill="#38bdf8" font-family="Consolas, Monaco, monospace" font-size="12" letter-spacing="2.2">HELLO, WORLD. I'M</text>
 
-  <!-- 3D Layered Name: Vignesh -->
   <text x="53" y="153" fill="#0f172a" font-family="Segoe UI, Arial Black, sans-serif" font-size="52" font-weight="900" letter-spacing="1">Vignesh</text>
   <text x="51" y="151" fill="#1d4ed8" font-family="Segoe UI, Arial Black, sans-serif" font-size="52" font-weight="900" letter-spacing="1">Vignesh</text>
   <text x="49" y="149" fill="#38bdf8" font-family="Segoe UI, Arial Black, sans-serif" font-size="52" font-weight="900" letter-spacing="1">Vignesh</text>
   <text x="47" y="147" fill="#f8fafc" font-family="Segoe UI, Arial Black, sans-serif" font-size="52" font-weight="900" letter-spacing="1">Vignesh</text>
 
-  <!-- 3D Layered Name: Sivaguru -->
   <text x="53" y="211" fill="#0f172a" font-family="Segoe UI, Arial Black, sans-serif" font-size="52" font-weight="900" letter-spacing="1">Sivaguru</text>
   <text x="51" y="209" fill="#0f766e" font-family="Segoe UI, Arial Black, sans-serif" font-size="52" font-weight="900" letter-spacing="1">Sivaguru</text>
   <text x="49" y="207" fill="#10b981" font-family="Segoe UI, Arial Black, sans-serif" font-size="52" font-weight="900" letter-spacing="1">Sivaguru</text>
@@ -44,49 +39,63 @@
   <text x="48" y="272" fill="#94a3b8" font-family="Consolas, Monaco, monospace" font-size="13">LLMs · LangGraph · Multimodal AI · Voice AI · RAG</text>
   <text x="48" y="294" fill="#64748b" font-family="Consolas, Monaco, monospace" font-size="12">Chennai, India</text>
 
-  <!-- Right ASCII Portrait Frame -->
   <rect x="525" y="46" width="330" height="265" rx="10" fill="#060913" stroke="#1e293b" stroke-width="1" />
   <circle cx="690" cy="178" r="125" fill="url(#portraitGlow)" />
-  <g font-family="Consolas, 'Courier New', monospace" font-size="7.4" fill="#cbd5e1" letter-spacing="1.4">
-    <text x="545" y="58" xml:space="preserve">%%%*+=+*+==--+####*=+==##################=</text>
-    <text x="545" y="65" xml:space="preserve">%@%*++=**==--*#*+=--:-=#%%%%%%##%%%##%%##+</text>
-    <text x="545" y="72" xml:space="preserve">%%%*+==*+=---+--::.:::::+################+</text>
-    <text x="545" y="79" xml:space="preserve">#%%*+=+#+=---::::........=%%#############+</text>
-    <text x="545" y="86" xml:space="preserve">#%%*+==#+=--..............=##############+</text>
-    <text x="545" y="93" xml:space="preserve">%%%*+++#*==-...............=%############+</text>
-    <text x="545" y="100" xml:space="preserve">%%%*+==#*==:...:....:.......+%###########+</text>
-    <text x="545" y="107" xml:space="preserve">#%%*+==#*=::...:....:.......=%###########+</text>
-    <text x="545" y="114" xml:space="preserve">%%%*+==**=:.....:...........=############+</text>
-    <text x="545" y="121" xml:space="preserve">%%%*===**=-........:::......=*###########+</text>
-    <text x="545" y="128" xml:space="preserve">%%%*+==**==:...:.:-==+-....:+**#######%##+</text>
-    <text x="545" y="135" xml:space="preserve">#%%*+==**==-....:-=**=--:..-=+**######%##+</text>
-    <text x="545" y="142" xml:space="preserve">%%#*+==**==-:..---=++===+-:===+*#########=</text>
-    <text x="545" y="149" xml:space="preserve">*+#*+==**=--=:-+++++=++++=====+*#########+</text>
-    <text x="545" y="156" xml:space="preserve">:+%#===*+==-=+=***++++***=-===+*#########+</text>
-    <text x="545" y="163" xml:space="preserve">*%#*+=+**==--+=+*****+**+---=++##########+</text>
-    <text x="545" y="170" xml:space="preserve">==++++=**==--*+=**+++=+++---=++##########+</text>
-    <text x="545" y="177" xml:space="preserve">:==+*==**=---*#+++=++==+=---=+*##########+</text>
-    <text x="545" y="184" xml:space="preserve">---++==**==--*#*++*+++*+=--=++*##########+</text>
-    <text x="545" y="191" xml:space="preserve">-:-++==**==--*##*=****+-=-.-++*##########+</text>
-    <text x="545" y="198" xml:space="preserve">:::+*==++==--*##=+=++=-=+=..+**##########+</text>
-    <text x="545" y="205" xml:space="preserve">--.=*==**==--*#=.**+++++*+:..=###########+</text>
-    <text x="545" y="212" xml:space="preserve">--:=*=+**=---*#:.+*******+:...-*#########+</text>
-    <text x="545" y="219" xml:space="preserve">==-+*==**----+=..=*******+:.:...-+#%#####+</text>
-    <text x="545" y="226" xml:space="preserve">--.=*==+*---::...-*******+.:::....:=*####+</text>
-    <text x="545" y="233" xml:space="preserve">--:=*==+*=-:...:.:++****+::::..:::...-*##+</text>
-    <text x="545" y="240" xml:space="preserve">==:=*==++:....::..:*****-......::.:::..=#+</text>
-    <text x="545" y="247" xml:space="preserve">==-=*==:..::....::.-***-...:::::.::::::.**</text>
-    <text x="545" y="254" xml:space="preserve">-++=*=:.:::::..::::.-*-.:::::::.:::::::.-*</text>
-    <text x="545" y="261" xml:space="preserve">**++*=::.::::::::::::::::::::::::::::::::+</text>
-    <text x="545" y="268" xml:space="preserve">++=+*-::.::::::::::::::::::::::::::::::::+</text>
-    <text x="545" y="275" xml:space="preserve">-=:=*::::::::::::::::-:::::::::::::::::::=</text>
-    <text x="545" y="282" xml:space="preserve">:-:=*::::::::::::::::::::::::::::::::::::-</text>
-    <text x="545" y="289" xml:space="preserve">.::=+::::::::::::::::::::::-::-:::::::::::</text>
-    <text x="545" y="296" xml:space="preserve">=*-=+::.::::::::---::-::::::::-:::-:::::::</text>
-    <text x="545" y="303" xml:space="preserve">=*##+:::.::::-------------------:--.::::::</text>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="4.8" fill="#e2e8f0" letter-spacing="1.05">
+    <text x="542" y="58" xml:space="preserve">            ...,.,..:;rssXXAAXriXr;:;AAAAAXXssssrii;;::,..          </text>
+    <text x="542" y="62.75" xml:space="preserve">          .,:,,,,::,isA55hh5XXriisiiAG33355222AAXsrrri;::,.         </text>
+    <text x="542" y="67.5" xml:space="preserve">         ..,;::,:::,rX22Xsrr;,rs;,ii2M#HM3552222Xssssri;:,,.        </text>
+    <text x="542" y="72.25" xml:space="preserve">        ..,:i;:;,;;:sAAr;;;:,,,;,.:::s5GHHh33355AAXsXsri;;:,.       </text>
+    <text x="542" y="77" xml:space="preserve">       ..,,;ri;;::;:r;:,:;;,........  :X5BHMhhh552AXXssrii;:,.      </text>
+    <text x="542" y="81.75" xml:space="preserve">      ...,:isr;:;:ii,.:::,,...      ....ih&amp;#HM3h355AAXXsrii;:,.     </text>
+    <text x="542" y="86.5" xml:space="preserve">     .,,,::rArii;:r:...,  ...       .,...;29#MHMh33222AXsrri;:,.    </text>
+    <text x="542" y="91.25" xml:space="preserve">    .,,,,:;sAXiiiir,..   .     .... ...  .,AB9SHMM3535AAXssri;:,.   </text>
+    <text x="542" y="96" xml:space="preserve">   .,,:,:;iX2Xsrisi.. ......  ..,,.........,2&amp;#SHHM33522AXsrii;:,.  </text>
+    <text x="542" y="100.75" xml:space="preserve">   .:::::;;A3AsrsX:. .....,.. ..,,. .. ... .;3&amp;SSGHhhh35AAXsri;:,.  </text>
+    <text x="542" y="105.5" xml:space="preserve">  .,::;::;rAhAssr;,.......... .....  . .. . ,5&amp;SSGHMHh335AAXsri;:,. </text>
+    <text x="542" y="110.25" xml:space="preserve">  ,:;;;;:;iAh2As;,, .. ...,,. .....   ......,A@SGGGGHMh352AAXsri::. </text>
+    <text x="542" y="115" xml:space="preserve"> .,:ii;;;;r2h5AXA;, ........ ....,:.  ......,29SGGHGGMMh352AXsri;;..</text>
+    <text x="542" y="119.75" xml:space="preserve"> ,:;ri;;;ii5M3ssXi.. .......,:::isXi........i5MHGGHGGHHM3352AXsri;,.</text>
+    <text x="542" y="124.5" xml:space="preserve">.,:;rrii;rr2M3AAXA;. ..,.,.:isrXAXA2i... ..:X2hMHGHGGHGHh3522Asrii,.</text>
+    <text x="542" y="129.25" xml:space="preserve">.:;isriiirs3MM5As2i. ...,,,iX5h3hh35Xi,..  ,X553MHHGGHGHMh352AXsrr,.</text>
+    <text x="542" y="134" xml:space="preserve">,:;rsriiiri5H3AXXXr,. . ..;ii5hMMMAisAAXi, r5AA53MMGHMHHHM352AXsrr:.</text>
+    <text x="542" y="138.75" xml:space="preserve">,;issrrriis3HhAAXXAi, .:rXXrishMMhXXrr235;ihAXXA23MHMMGHHM3352Asrs:.</text>
+    <text x="542" y="143.5" xml:space="preserve">:irirrrr;rXhGhAAsrrsX:,AM5XsXAX33sA2AA25hi52XsXA25MHHMGGHMh352AXss:,</text>
+    <text x="542" y="148.25" xml:space="preserve">,::rXssr;sAhGhAXA;iAh5;3h33Mh5A25X5MHHM33iAAsrsA55HHHMHGGMh332AXss:,</text>
+    <text x="542" y="153" xml:space="preserve"> ,rsXXsr;sXhHhXsssiXhHX2hhHMHhA33A2h3hhhMisXrrsA53HHHHHGGHhh35AXss;,</text>
+    <text x="542" y="157.75" xml:space="preserve">.irX2XsrrsX3GMAXXXs;555XHhhhM35MM52MMhhM3:AArrX223HMHHHGGHhh352Xss;,</text>
+    <text x="542" y="162.5" xml:space="preserve">,isrssssssAhHH52sXX;223iHMMhMh5MM55hHMMh2;srirA22hGMHHHGHHM3352Xss;,</text>
+    <text x="542" y="167.25" xml:space="preserve">,;:irrssssshSHAXXXX:5MG55hhhMM222s235335A;r;is222MHMHMHHHHhh352Xss;,</text>
+    <text x="542" y="172" xml:space="preserve"> ,;;;ssXsrrhSM2Asrs:2HH923332AXA22XsXA25XiiiiX223MHHHHHHHHhh352Xss;,</text>
+    <text x="542" y="176.75" xml:space="preserve">.,:;:sXXrrXhGMAAsis:2MGSGX55h5A353XAM522iriirA253hHGHMHGHHMh352Xss;,</text>
+    <text x="542" y="181.5" xml:space="preserve"> .,,;sXX;sXhGMXA2ir;2MHG#GA3hMh5555MhhArsrXiX2553hHHHMHGHHhh352Xss;,</text>
+    <text x="542" y="186.25" xml:space="preserve">...,;sXrrsX3GHXrsir:AMMHH9MsMHMhA3hMG2r23ii225353MHHHMHHGHhh35AXss;,</text>
+    <text x="542" y="191" xml:space="preserve">...,;sXXrsXAGhsAXir:2MMHH#G3rMGMhHHMXr5232,rhH35hMHHHMHGGHhh35AXss;,</text>
+    <text x="542" y="195.75" xml:space="preserve"> ...:sXXrrX5HhXXXir;2MMHG92MHXX52AX;s55253i ih#3hMHHHMHGHMh352AXsr;.</text>
+    <text x="542" y="200.5" xml:space="preserve"> ...,sXsris2MhXXsrs:AMMH@ArGhH3X2225553533s..;h#MMMHHHHGHMh552Xsrr;.</text>
+    <text x="542" y="205.25" xml:space="preserve"> .. ,rssrrX2MhAsrrs:2MMSG;rGh3M3hhh33hh335s,.,:299#GHMMHHh352AXsrr:.</text>
+    <text x="542" y="210" xml:space="preserve"> ...,rssrrX2MMXsiss:2MH@5,iHhhhhhhMhhhhh53s...,.X3G&amp;9SMHMh352AXsri:.</text>
+    <text x="542" y="214.75" xml:space="preserve"> .,,,iss;sX2MhAriis;2#BGr.:3hhMhhhhhhhh53hr......,iAh#&amp;9Gh52AXsrii:.</text>
+    <text x="542" y="219.5" xml:space="preserve"> ...,irr:irXh32i;iXis5A;...2M2hMhhh33h33HH:,........,iAhGSM5AXsri;,.</text>
+    <text x="542" y="224.25" xml:space="preserve"> ....irr;;irh3srirAr;:.....iHh2Mhhhhhh3hB2.,.......,,,,:is235Xsi;;,.</text>
+    <text x="542" y="229" xml:space="preserve">  ...;ii;;is35rsAs;,  ......5#55MMMMMh2Gh:,,,.. ...,,,,...,;rXXi;:..</text>
+    <text x="542" y="233.75" xml:space="preserve">  ...;i;;;ir3hAs;......,,,..:5Mh33hh53H3;,.,.......,,. ......:;i;:. </text>
+    <text x="542" y="238.5" xml:space="preserve">   ..:i;;;;r3A;..,.....,,....;39Mh55MSMi.,. .......,..,,.......,;,. </text>
+    <text x="542" y="243.25" xml:space="preserve">   ..,;;::ii;....,,......,,,,.;3BhMM9Hs....,,.,......,,........ ,.  </text>
+    <text x="542" y="248" xml:space="preserve">    .,:::;:......,,:. .,,,,.,,.;59G&amp;3i.,..,.........,,........   .  </text>
+    <text x="542" y="252.75" xml:space="preserve">    ..,:::.. .....,,:,..,,,,,::,:5H5:,,,,,,,.,,...,,,,.......       </text>
+    <text x="542" y="257.5" xml:space="preserve">     .,,:,........,,,:,,,.,..,,:,,i,:,.,,,,,,,,,.,,,,... .. .       </text>
+    <text x="542" y="262.25" xml:space="preserve">      .,,.... .....,,,,,,,:,,,,,,,::,,,:,,,,,,,,,,,,,..... .        </text>
+    <text x="542" y="267" xml:space="preserve">       ..   .. ......,,,,,,,,::,,;i:,:,,,,,,,,,,,,,....... .        </text>
+    <text x="542" y="271.75" xml:space="preserve">             . .........,,,,,,,,,:i:,,,,,,,,,,,,,,........          </text>
+    <text x="542" y="276.5" xml:space="preserve">             ..........,,,,,,,,.,,,,,,,,,,,,,,,,,........           </text>
+    <text x="542" y="281.25" xml:space="preserve">             ..........,,,,,,,,,,,,,,,..,,,,,,,.,........           </text>
+    <text x="542" y="286" xml:space="preserve">                ........,,,.,,,,,,,,,,,,,,,,.........               </text>
+    <text x="542" y="290.75" xml:space="preserve">                  ........,,,,,,.,,,,,,,,...........                </text>
+    <text x="542" y="295.5" xml:space="preserve">                    ......,,,,,.,,,,,,,............                 </text>
+    <text x="542" y="300.25" xml:space="preserve">                    ..............,.............                    </text>
   </g>
 
-  <!-- Bottom Divider & Metrics -->
   <line x1="48" y1="325" x2="852" y2="325" stroke="#1e293b" stroke-width="1" />
 
   <text x="48" y="350" fill="#64748b" font-family="Consolas, monospace" font-size="10" letter-spacing="1.4">REPOSITORIES</text>
