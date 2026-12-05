@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-wow.svg?v=2" alt="Vignesh Sivaguru — 3D Type & ASCII Portrait" width="100%" />
+  <img src="assets/hero-wow.svg?v=3" alt="Vignesh Sivaguru — 3D Type & Halftone Portrait" width="100%" />
 </p>
 
 <p align="center">
