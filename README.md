@@ -11,6 +11,9 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Vignesh253&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/badge/Open_to-AI_Engineer_%26_Summer_2027_Research-10B981?style=for-the-badge" alt="Open to Work" />
+  <a href="https://vignesh253.github.io/vignesh-recruiter-portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Website-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Website" />
+  </a>
   <a href="https://www.linkedin.com/in/vignesh-sivaguru-0a2396287/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -25,6 +28,7 @@
 
 | Application | Domain | Tech Stack | Live Link |
 | :--- | :--- | :--- | :--- |
+| **Recruiter Portfolio** | Interactive Portfolio, Case Studies & Resume | HTML, CSS, JS, GitHub Pages | [![Live Site](https://img.shields.io/badge/Visit-Portfolio-6366F1?style=flat-square&logo=githubpages&logoColor=white)](https://vignesh253.github.io/vignesh-recruiter-portfolio/) |
 | **Medi-E-learn** | Multilingual Voice AI Medical Learning (11 Languages) | Whisper STT, TTS, Groq/Sarvam, JS | [![Live Demo](https://img.shields.io/badge/Try_Live-Vercel-000000?style=flat-square&logo=vercel)](https://medi-e-learn.vercel.app/) |
 | **RegulatorCockpit** | 6-Agent Regulatory & Compliance Intelligence | LangGraph, FastAPI, Supabase, Jira, Docker | [![Live Space](https://img.shields.io/badge/Try_Live-HF_Spaces-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/viki45101/RegulatorCockpit) |
 
