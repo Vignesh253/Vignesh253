@@ -100,6 +100,8 @@
 
 - **[Medi-E-learn](https://github.com/Vignesh253/Medi-E-learn)** ([Live Demo](https://medi-e-learn.vercel.app/)) — *Multilingual Voice AI Medical Learning Platform*
   - Integrates STT, translation, TTS, and AI patient simulations across **11 Indian languages** (tested with 30+ users at SRM Medical College).
+- **[Multilingual Speaker Diarization & ASR Enhancement](https://github.com/Vignesh253/multilingual-diarization-asr-enhancement)** — *Speech AI Research & LLM-based Correction*
+  - Benchmarked diarization across **99 multilingual videos** and developed an acoustically validated LLM correction pipeline tested on 50 videos. Reported DER improved in the enhancement run, with scoring-configuration and ASR-metric limitations documented.
 - **[RegulatorCockpit](https://github.com/Vignesh253/regulator-cockpit)** ([Live Space](https://huggingface.co/spaces/viki45101/RegulatorCockpit)) — *6-Agent LangGraph Regulatory Intelligence Platform*
   - Orchestrates Researcher, Analyst, Impact, Conflict, Resolver, and Writer agents with automated PDF, Jira, and Slack outputs.
 - **[LegalGPT](https://github.com/Vignesh253/legalgpt)** — *Hallucination-Aware Hybrid RAG System*
